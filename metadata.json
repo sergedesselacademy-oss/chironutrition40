@@ -1,0 +1,6 @@
+{
+  "name": "CHIRONUTRITION",
+  "description": "Application web de nutrition de précision basée sur la mesure morphologique de la main, le suivi des macronutriments et l'analyse assistée des repas.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
